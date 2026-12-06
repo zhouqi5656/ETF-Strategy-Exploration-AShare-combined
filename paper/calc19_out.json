@@ -1,0 +1,47 @@
+{
+ "claude": {
+  "block5": {
+   "p_top1_cagr": 0.0151,
+   "p_max_sharpe": 0.0336
+  },
+  "block20": {
+   "p_top1_cagr": 0.0184,
+   "p_max_sharpe": 0.0412
+  },
+  "block60": {
+   "p_top1_cagr": 0.0127,
+   "p_max_sharpe": 0.0435
+  }
+ },
+ "chatgpt": {
+  "block5": {
+   "p_top1_cagr": 0.0078,
+   "p_max_sharpe": 0.0162
+  },
+  "block20": {
+   "p_top1_cagr": 0.0107,
+   "p_max_sharpe": 0.0174
+  },
+  "block60": {
+   "p_top1_cagr": 0.008,
+   "p_max_sharpe": 0.0129
+  }
+ },
+ "deepseek": {
+  "block5": {
+   "p_top1_cagr": 0.1221,
+   "p_max_sharpe": 0.1707
+  },
+  "block20": {
+   "p_top1_cagr": 0.1108,
+   "p_max_sharpe": 0.1649
+  },
+  "block60": {
+   "p_top1_cagr": 0.1029,
+   "p_max_sharpe": 0.1508
+  }
+ },
+ "meta": {
+  "NB": 10000
+ }
+}

@@ -1,0 +1,5 @@
+{"round_id": 2, "candidate_id": "candidate_r2", "code_hash": "4d88f60e", "reason": "backtest_failed"}
+{"round_id": 11, "candidate_id": "candidate_r11", "code_hash": "43946158", "reason": "backtest_failed"}
+{"round_id": 42, "candidate_id": "candidate_r42", "code_hash": "5d9f7afb", "reason": "backtest_failed"}
+{"round_id": 43, "candidate_id": "candidate_r43", "code_hash": "34493005", "reason": "backtest_failed"}
+{"round_id": 46, "candidate_id": "candidate_r46", "code_hash": "", "reason": "diversity_failed"}

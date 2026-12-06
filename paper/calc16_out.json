@@ -1,0 +1,92 @@
+{
+ "claude": {
+  "sr_hat": 0.05811667970560341,
+  "sigma_hat_hac": 0.021664648077674323,
+  "sr0_star": 0.022481504738413566,
+  "sr0_star_bisect": 0.022481504738413573,
+  "sd_all": 0.023291205620507467,
+  "hac_variance_ratio": 1.082617051856897,
+  "hac_lag": 8,
+  "sigma_iid_bldp": 0.02082160517993136,
+  "dsr_full_hac": 0.5640065359194849,
+  "dsr_full_original_nohac": 0.5665743669639549,
+  "sharpe_max": {
+   "round": 53,
+   "daily_sr": 0.12411000144281752,
+   "dsr_full_hac": 0.9985346234651168,
+   "dsr_full_nohac": 0.9993864405217164
+  },
+  "n_candidates_dsr_gt_095_full": 3,
+  "out_of_log_L": {
+   "L": 0.013229541720203632,
+   "thr": 0.009585615214667161,
+   "ratio": 1.3801452931222211,
+   "triggers": true
+  },
+  "windows": {
+   "total_n_ge2": 116,
+   "pass_n_ge2": 10,
+   "max_len_pass": 6
+  }
+ },
+ "chatgpt": {
+  "sr_hat": 0.06310411629079736,
+  "sigma_hat_hac": 0.020669724877279416,
+  "sr0_star": 0.02910544435831524,
+  "sr0_star_bisect": 0.029105444358315195,
+  "sd_all": 0.01726621414115928,
+  "hac_variance_ratio": 0.9917847847391694,
+  "hac_lag": 8,
+  "sigma_iid_bldp": 0.020755154727199337,
+  "dsr_full_hac": 0.8629836168862215,
+  "dsr_full_original_nohac": 0.861993688871094,
+  "sharpe_max": {
+   "round": 11,
+   "daily_sr": 0.09246872216692711,
+   "dsr_full_hac": 0.9912198793409341,
+   "dsr_full_nohac": 0.9936252700969331
+  },
+  "n_candidates_dsr_gt_095_full": 1,
+  "out_of_log_L": {
+   "L": 0.013229541720203632,
+   "thr": 0.01240991621855302,
+   "ratio": 1.0660460141080774,
+   "triggers": true
+  },
+  "windows": {
+   "total_n_ge2": 172,
+   "pass_n_ge2": 60,
+   "max_len_pass": 27
+  }
+ },
+ "deepseek": {
+  "sr_hat": 0.041793805395112245,
+  "sigma_hat_hac": 0.01990545340043125,
+  "sr0_star": 0.009052248173299388,
+  "sr0_star_bisect": 0.009052248173299375,
+  "sd_all": 0.013229541720203632,
+  "hac_variance_ratio": 0.935883068347158,
+  "hac_lag": 8,
+  "sigma_iid_bldp": 0.020576015534881777,
+  "dsr_full_hac": 0.7056979397157326,
+  "dsr_full_original_nohac": 0.699594145044014,
+  "sharpe_max": {
+   "round": 42,
+   "daily_sr": 0.07516332051690723,
+   "dsr_full_hac": 0.9794471727156217,
+   "dsr_full_nohac": 0.9836166184154057
+  },
+  "n_candidates_dsr_gt_095_full": 3,
+  "out_of_log_L": {
+   "L": 0.01726621414115928,
+   "thr": 0.003859677936444247,
+   "ratio": 4.473485722248083,
+   "triggers": true
+  },
+  "windows": {
+   "total_n_ge2": 718,
+   "pass_n_ge2": 2,
+   "max_len_pass": 3
+  }
+ }
+}

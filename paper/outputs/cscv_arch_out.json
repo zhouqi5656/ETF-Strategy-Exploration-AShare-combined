@@ -1,0 +1,23 @@
+{
+ "claude": {
+  "arch": {
+   "pbo": 0.0,
+   "median_logit": 4.0943445622220995,
+   "n_splits": 10
+  }
+ },
+ "chatgpt": {
+  "arch": {
+   "pbo": 0.15079365079365079,
+   "median_logit": 2.9618307218783086,
+   "n_splits": 10
+  }
+ },
+ "deepseek": {
+  "arch": {
+   "pbo": 0.21031746031746032,
+   "median_logit": 1.0340737675305387,
+   "n_splits": 10
+  }
+ }
+}

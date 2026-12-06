@@ -1,0 +1,209 @@
+{
+ "claude": {
+  "winner": 59,
+  "qual": [
+   56,
+   58,
+   59
+  ],
+  "winner_is_top_cagr_among_qualified": true,
+  "winner_is_top_cagr_all60": true,
+  "winner_cagr_repo": 0.14358689273977343,
+  "sr0_star": 0.022481504738413573,
+  "sd_all": 0.023291205620507467,
+  "N_star_full_sd": 3,
+  "bootstrap": {
+   "null0": {
+    "p_max_sharpe": 0.0458,
+    "p_top1_cagr_all60": 0.0206,
+    "p_topn_cagr_maxsr": 0.0254,
+    "p_floor12_then_top_cagr": 0.0204,
+    "share_draws_with_survivor": 0.0956,
+    "p_floor12_given_survivor": 0.21338912133891214
+   },
+   "nullS": {
+    "p_max_sharpe": 0.6246,
+    "p_top1_cagr_all60": 0.4242,
+    "p_topn_cagr_maxsr": 0.5052,
+    "p_floor12_then_top_cagr": 0.4204,
+    "share_draws_with_survivor": 0.7818,
+    "p_floor12_given_survivor": 0.5377334356612945
+   }
+  },
+  "common_sharpe_daily": 0.03790734234497419,
+  "collapse_0.95": {
+   "N_eff": 42,
+   "sd_reps": 0.026758380346902012,
+   "dsr_full_collapsed": 0.48187941207535023,
+   "p_top1_cagr_boot": 0.017,
+   "cluster_sizes": [
+    9,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "collapse_0.90": {
+   "N_eff": 17,
+   "sd_reps": 0.021218865146093436,
+   "dsr_full_collapsed": 0.8138250417472555,
+   "p_top1_cagr_boot": 0.0162,
+   "cluster_sizes": [
+    41,
+    3,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "collapse_chain_54_56_58_59": {
+   "N_eff": 57,
+   "sd_reps": 0.023485532930553173,
+   "dsr_full_collapsed": 0.5639425923676217,
+   "p_top1_cagr_boot": 0.0164
+  }
+ },
+ "chatgpt": {
+  "winner": 58,
+  "qual": [
+   46,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
+  ],
+  "winner_is_top_cagr_among_qualified": true,
+  "winner_is_top_cagr_all60": true,
+  "winner_cagr_repo": 0.1496526832879057,
+  "sr0_star": 0.029105444358315195,
+  "sd_all": 0.01726621414115928,
+  "N_star_full_sd": 12,
+  "bootstrap": {
+   "null0": {
+    "p_max_sharpe": 0.0192,
+    "p_top1_cagr_all60": 0.01,
+    "p_topn_cagr_maxsr": 0.0146,
+    "p_floor12_then_top_cagr": 0.0098,
+    "share_draws_with_survivor": 0.1308,
+    "p_floor12_given_survivor": 0.07492354740061162
+   },
+   "nullS": {
+    "p_max_sharpe": 0.5188,
+    "p_top1_cagr_all60": 0.3406,
+    "p_topn_cagr_maxsr": 0.4284,
+    "p_floor12_then_top_cagr": 0.34,
+    "share_draws_with_survivor": 0.847,
+    "p_floor12_given_survivor": 0.4014167650531287
+   }
+  },
+  "common_sharpe_daily": 0.03696463198724133,
+  "collapse_0.95": {
+   "N_eff": 41,
+   "sd_reps": 0.019316394971429392,
+   "dsr_full_collapsed": 0.8407983646943447,
+   "p_top1_cagr_boot": 0.0082,
+   "cluster_sizes": [
+    9,
+    8,
+    4,
+    2,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "collapse_0.90": {
+   "N_eff": 27,
+   "sd_reps": 0.021375221994292107,
+   "dsr_full_collapsed": 0.8299830895694305,
+   "p_top1_cagr_boot": 0.0096,
+   "cluster_sizes": [
+    19,
+    10,
+    3,
+    3,
+    2,
+    2,
+    1,
+    1
+   ]
+  }
+ },
+ "deepseek": {
+  "winner": 45,
+  "qual": [
+   45
+  ],
+  "winner_is_top_cagr_among_qualified": true,
+  "winner_is_top_cagr_all60": true,
+  "winner_cagr_repo": 0.12014036346096013,
+  "sr0_star": 0.009052248173299375,
+  "sd_all": 0.013229541720203632,
+  "N_star_full_sd": 2,
+  "bootstrap": {
+   "null0": {
+    "p_max_sharpe": 0.1746,
+    "p_top1_cagr_all60": 0.1186,
+    "p_topn_cagr_maxsr": 0.1186,
+    "p_floor12_then_top_cagr": 0.0898,
+    "share_draws_with_survivor": 0.1166,
+    "p_floor12_given_survivor": 0.7701543739279588
+   },
+   "nullS": {
+    "p_max_sharpe": 0.9046,
+    "p_top1_cagr_all60": 0.8084,
+    "p_topn_cagr_maxsr": 0.8084,
+    "p_floor12_then_top_cagr": 0.7888,
+    "share_draws_with_survivor": 0.846,
+    "p_floor12_given_survivor": 0.932387706855792
+   }
+  },
+  "common_sharpe_daily": 0.036697606417771006,
+  "collapse_0.95": {
+   "N_eff": 32,
+   "sd_reps": 0.015447369698626538,
+   "dsr_full_collapsed": 0.6808368813035877,
+   "p_top1_cagr_boot": 0.1112,
+   "cluster_sizes": [
+    9,
+    6,
+    6,
+    3,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "collapse_0.90": {
+   "N_eff": 20,
+   "sd_reps": 0.019020812597487384,
+   "dsr_full_collapsed": 0.6115569951369666,
+   "p_top1_cagr_boot": 0.1026,
+   "cluster_sizes": [
+    32,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  }
+ },
+ "meta": {
+  "NB": 5000,
+  "seconds": 214.06040406227112
+ }
+}

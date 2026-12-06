@@ -1,0 +1,205 @@
+{
+ "meta": {
+  "seed": 20261501,
+  "NB": 20000,
+  "block": 20,
+  "null": "zero-skill, each candidate demeaned",
+  "cagr_rank": "sum log1p (monotone in CAGR), as calc20",
+  "reproduction_ok": true,
+  "a_max_sharpe_range_multi_candidate_logs": {
+   "logs": [
+    "claude",
+    "chatgpt"
+   ],
+   "min": 5.451612903225806,
+   "max": 8.633663366336634
+  },
+  "b_cagr_rule_range_multi_candidate_logs": {
+   "logs": [
+    "claude",
+    "chatgpt"
+   ],
+   "min": 3.4067796610169494,
+   "max": 3.6666666666666674
+  }
+ },
+ "claude": {
+  "n_qual": 3,
+  "qualified": [
+   56,
+   58,
+   59
+  ],
+  "winner": 59,
+  "single_candidate": false,
+  "p": {
+   "p_all_max_sr": 0.0436,
+   "p_fixed_max_sr": 0.00505,
+   "p_top1_cagr": 0.0176,
+   "p_qual_top_cagr": 0.0048
+  },
+  "mc_se": {
+   "p_all_max_sr": 0.0014439362866830378,
+   "p_fixed_max_sr": 0.000501223378345424,
+   "p_top1_cagr": 0.0009297913744491288,
+   "p_qual_top_cagr": 0.0004887207791776404
+  },
+  "reproduction": {
+   "p_top1_cagr": {
+    "ours": 0.0176,
+    "calc20": 0.0176,
+    "published": 0.018,
+    "identical_to_calc20": true,
+    "within_tol_of_published": true,
+    "tol": 0.0033203191308786312
+   },
+   "p_all_max_sr": {
+    "ours": 0.0436,
+    "calc20": 0.0436,
+    "published": 0.044,
+    "identical_to_calc20": true,
+    "within_tol_of_published": true,
+    "tol": 0.0048507240776679925
+   },
+   "p_fixed_max_sr": {
+    "ours": 0.00505,
+    "calc20": 0.00505,
+    "published": 0.0051,
+    "identical_to_calc20": true,
+    "within_tol_of_published": true,
+    "tol": 0.00156105774211312
+   }
+  },
+  "a_max_sharpe": {
+   "num": 0.0436,
+   "den": 0.00505,
+   "ratio": 8.633663366336634
+  },
+  "b_cagr_rule": {
+   "num": 0.0176,
+   "den": 0.0048,
+   "ratio": 3.6666666666666674
+  },
+  "published_mixed_ratio": 3.4851485148514856
+ },
+ "chatgpt": {
+  "n_qual": 7,
+  "qualified": [
+   46,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60
+  ],
+  "winner": 58,
+  "single_candidate": false,
+  "p": {
+   "p_all_max_sr": 0.0169,
+   "p_fixed_max_sr": 0.0031,
+   "p_top1_cagr": 0.01005,
+   "p_qual_top_cagr": 0.00295
+  },
+  "mc_se": {
+   "p_all_max_sr": 0.000911438149300324,
+   "p_fixed_max_sr": 0.0003930896844232878,
+   "p_top1_cagr": 0.0007053012654178355,
+   "p_qual_top_cagr": 0.0003834903844948397
+  },
+  "reproduction": {
+   "p_top1_cagr": {
+    "ours": 0.01005,
+    "calc20": 0.01005,
+    "published": 0.01,
+    "identical_to_calc20": true,
+    "within_tol_of_published": true,
+    "tol": 0.007110687091920543
+   },
+   "p_all_max_sr": {
+    "ours": 0.0169,
+    "calc20": 0.0169,
+    "published": 0.017,
+    "identical_to_calc20": true,
+    "within_tol_of_published": true,
+    "tol": 0.0032422527235832954
+   },
+   "p_fixed_max_sr": {
+    "ours": 0.0031,
+    "calc20": 0.0031,
+    "published": 0.0031,
+    "identical_to_calc20": true,
+    "within_tol_of_published": true,
+    "tol": 0.0012292690532698634
+   }
+  },
+  "a_max_sharpe": {
+   "num": 0.0169,
+   "den": 0.0031,
+   "ratio": 5.451612903225806
+  },
+  "b_cagr_rule": {
+   "num": 0.01005,
+   "den": 0.00295,
+   "ratio": 3.4067796610169494
+  },
+  "published_mixed_ratio": 3.241935483870968
+ },
+ "deepseek": {
+  "n_qual": 1,
+  "qualified": [
+   45
+  ],
+  "winner": 45,
+  "single_candidate": true,
+  "p": {
+   "p_all_max_sr": 0.1651,
+   "p_fixed_max_sr": 0.01305,
+   "p_top1_cagr": 0.11655,
+   "p_qual_top_cagr": 0.01305
+  },
+  "mc_se": {
+   "p_all_max_sr": 0.0026252808421195627,
+   "p_fixed_max_sr": 0.0008024866821324825,
+   "p_top1_cagr": 0.0022689876321831284,
+   "p_qual_top_cagr": 0.0008024866821324825
+  },
+  "reproduction": {
+   "p_top1_cagr": {
+    "ours": 0.11655,
+    "calc20": 0.11655,
+    "published": 0.117,
+    "identical_to_calc20": true,
+    "within_tol_of_published": true,
+    "tol": 0.007318353906919177
+   },
+   "p_all_max_sr": {
+    "ours": 0.1651,
+    "calc20": 0.1651,
+    "published": 0.165,
+    "identical_to_calc20": true,
+    "within_tol_of_published": true,
+    "tol": 0.008373928498532357
+   },
+   "p_fixed_max_sr": {
+    "ours": 0.01305,
+    "calc20": 0.01305,
+    "published": 0.0131,
+    "identical_to_calc20": true,
+    "within_tol_of_published": true,
+    "tol": 0.0024620065298419074
+   }
+  },
+  "a_max_sharpe": {
+   "num": 0.1651,
+   "den": 0.01305,
+   "ratio": 12.651340996168582
+  },
+  "b_cagr_rule": {
+   "num": 0.11655,
+   "den": 0.01305,
+   "ratio": 8.931034482758621
+  },
+  "published_mixed_ratio": 8.931034482758621
+ }
+}

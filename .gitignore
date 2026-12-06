@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+*/data/raw/
+paper/outputs/m4_c_shards/
+paper/manuscript/
+*.log

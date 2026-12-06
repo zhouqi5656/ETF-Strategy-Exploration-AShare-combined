@@ -1,0 +1,53 @@
+{
+ "claude": {
+  "kappa_0.849": {
+   "rho_star": 0.7284052784043527,
+   "fires_at_observed_rho": false
+  },
+  "kappa_0.750": {
+   "rho_star": 0.6519720054740191,
+   "fires_at_observed_rho": false
+  },
+  "kappa_0.650": {
+   "rho_star": 0.5366491197139307,
+   "fires_at_observed_rho": false
+  },
+  "rho_bar": 0.731792218090936,
+  "sigma_hat": 0.021664648077674323,
+  "thr": 0.009585615214667165
+ },
+ "chatgpt": {
+  "kappa_0.849": {
+   "rho_star": 0.49990452322691115,
+   "fires_at_observed_rho": false
+  },
+  "kappa_0.750": {
+   "rho_star": 0.35916565377152154,
+   "fires_at_observed_rho": false
+  },
+  "kappa_0.650": {
+   "rho_star": 0.14681817809817954,
+   "fires_at_observed_rho": false
+  },
+  "rho_bar": 0.6855088612688073,
+  "sigma_hat": 0.02066972487727942,
+  "thr": 0.012409916218553
+ },
+ "deepseek": {
+  "kappa_0.849": {
+   "rho_star": 0.9478393967365776,
+   "fires_at_observed_rho": true
+  },
+  "kappa_0.750": {
+   "rho_star": 0.9331601511237722,
+   "fires_at_observed_rho": true
+  },
+  "kappa_0.650": {
+   "rho_star": 0.911012035519815,
+   "fires_at_observed_rho": true
+  },
+  "rho_bar": 0.6912109110738276,
+  "sigma_hat": 0.019905453400431254,
+  "thr": 0.0038596779364442418
+ }
+}

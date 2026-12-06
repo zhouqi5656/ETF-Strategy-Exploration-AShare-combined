@@ -1,0 +1,34 @@
+"""Auto-created Round 1 starter; edit only the ALLOWED ZONE."""
+import pandas as pd
+
+from prepare import ETFS, MAX_SINGLE_POSITION
+
+
+# === ALLOWED ZONE START ===
+def strategy_twelve_minus_one_momentum(prices_until_t, state):
+    if prices_until_t.empty:
+        return {}
+    row = prices_until_t.iloc[-1]
+    date = pd.Timestamp(row["date"])
+    month_key = (date.year, date.month)
+    if state.get("month_key") == month_key:
+        return state.get("weights", {})
+    scores = {}
+    for etf in ETFS:
+        if etf not in prices_until_t.columns:
+            continue
+        recent_col = f"{etf}_momentum_1m"
+        annual_col = f"{etf}_momentum_12m"
+        for factor_col in (recent_col, annual_col):
+            if factor_col not in prices_until_t.columns:
+                raise KeyError(f"required factor missing: {factor_col}")
+        recent = row.get(recent_col)
+        annual = row.get(annual_col)
+        if pd.notna(row.get(etf)) and pd.notna(recent) and pd.notna(annual) and 1.0 + float(recent) > 0.0:
+            scores[etf] = (1.0 + float(annual)) / (1.0 + float(recent)) - 1.0
+    selected = sorted(scores, key=scores.get, reverse=True)[:5]
+    weights = ({etf: 1.0 / len(selected) for etf in selected} if selected else {})
+    state["month_key"] = month_key
+    state["weights"] = weights
+    return weights
+# === ALLOWED ZONE END ===
