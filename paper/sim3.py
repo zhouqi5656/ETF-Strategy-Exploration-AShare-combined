@@ -12,7 +12,7 @@ if hasattr(sys.stdout, 'reconfigure'):
 import numpy as np
 from scipy import stats
 
-WORK = pathlib.Path(__file__).resolve().parent
+WORK = pathlib.Path(r'C:\Users\15624\Desktop\论文修改\_frl_work')
 G = 0.5772156649
 
 
@@ -48,7 +48,7 @@ SCREENS = [('floor', 0.08), ('floor', 0.10), ('floor', 0.12), ('topk', 3), ('top
 
 
 def run(s0, tau, reps, rng):
-    acc = {sc: dict(n=[], n0=0, n1=0, v=0, r=[], dl=[], pA=0, pC=0, pR=0, pS=0, bad=0, pS1=0) for sc in SCREENS}
+    acc = {sc: dict(n=[], n0=0, n1=0, v=0, r=[], dl=[], pA=0, pC=0, pR=0, pS=0, bad=0, pS1=0, pD=0, pA1=0) for sc in SCREENS}
     for _ in range(reps):
         f = rng.standard_normal((T, 1)); e = rng.standard_normal((T, N))
         sig = (VOL / np.sqrt(ANN)) * np.exp(VD * rng.standard_normal(N) - VD ** 2 / 2)
@@ -72,7 +72,7 @@ def run(s0, tau, reps, rng):
             w = Sset[np.argmax(cagr[Sset])]
             sr, se = pse(w)
             if n == 1:
-                a['n1'] += 1; a['pS1'] += dsr(sr, se, 0.0) > 0.95; continue
+                a['n1'] += 1; a['pS1'] += dsr(sr, se, 0.0) > 0.95; a['pA1'] += dsr(sr, se, sr0A) > 0.95; continue  # v3m: pass_all_n1 (no RNG)
             sdS = SRv[Sset].std(ddof=1)
             others = np.setdiff1d(np.arange(N), [w])
             Rr = np.concatenate([[w], rng.choice(others, n - 1, replace=False)])
@@ -80,6 +80,7 @@ def run(s0, tau, reps, rng):
             dA = dsr(sr, se, sr0A); dC = dsr(sr, se, sd_all * h(n)); dR = dsr(sr, se, sdR * h(n)); dS = dsr(sr, se, sdS * h(n))
             a['v'] += 1; a['r'].append(sdS / sd_all); a['dl'].append(dS - dA)
             a['pA'] += dA > 0.95; a['pC'] += dC > 0.95; a['pR'] += dR > 0.95; a['pS'] += dS > 0.95
+            a['pD'] += dsr(sr, se, sdS * h(N)) > 0.95  # v3m: pass_disp_only, N=60 kept, qualified-set sd (no RNG)
             a['bad'] += (S[w] < np.median(S)) if tau > 0 else 0
     out = {}
     for sc, a in acc.items():
@@ -89,7 +90,9 @@ def run(s0, tau, reps, rng):
             r_mean=float(np.mean(a['r'])) if a['r'] else None, delta_mean=float(np.mean(a['dl'])) if a['dl'] else None,
             pass_all=a['pA'] / v, pass_count_only=a['pC'] / v, pass_rand_subset=a['pR'] / v, pass_screened=a['pS'] / v,
             se_pass_screened=se(a['pS'] / v), se_pass_all=se(a['pA'] / v),
-            pass_n1_psr0=(a['pS1'] / a['n1']) if a['n1'] else None, winner_below_median_true_sr=a['bad'] / v)
+            pass_n1_psr0=(a['pS1'] / a['n1']) if a['n1'] else None, winner_below_median_true_sr=a['bad'] / v,
+            pass_disp_only=a['pD'] / v, pass_all_n1=(a['pA1'] / a['n1']) if a['n1'] else None,
+            n0_count=int(a['n0']), n1_count=int(a['n1']), cnt_pass_all=int(a['pA']), cnt_pass_count_only=int(a['pC']), cnt_pass_rand_subset=int(a['pR']), cnt_pass_screened=int(a['pS']), cnt_pass_disp_only=int(a['pD']), cnt_pass_n1_psr0=int(a['pS1']), cnt_pass_all_n1=int(a['pA1']))
     return out
 
 

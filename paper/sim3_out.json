@@ -47,7 +47,18 @@
    "se_pass_screened": 0.016703661166333296,
    "se_pass_all": 0.0067324545115010305,
    "pass_n1_psr0": 0.4074074074074074,
-   "winner_below_median_true_sr": 0.0
+   "winner_below_median_true_sr": 0.0,
+   "pass_disp_only": 0.14620535714285715,
+   "pass_all_n1": 0.0,
+   "n0_count": 2726,
+   "n1_count": 378,
+   "cnt_pass_all": 38,
+   "cnt_pass_count_only": 205,
+   "cnt_pass_rand_subset": 137,
+   "cnt_pass_screened": 446,
+   "cnt_pass_disp_only": 131,
+   "cnt_pass_n1_psr0": 154,
+   "cnt_pass_all_n1": 0
   },
   "floor0.10": {
    "reps": 4000,
@@ -65,7 +76,18 @@
    "se_pass_screened": 0.018916533550094417,
    "se_pass_all": 0.010139280875889953,
    "pass_n1_psr0": 0.6784660766961652,
-   "winner_below_median_true_sr": 0.0
+   "winner_below_median_true_sr": 0.0,
+   "pass_disp_only": 0.30272108843537415,
+   "pass_all_n1": 0.0,
+   "n0_count": 3073,
+   "n1_count": 339,
+   "cnt_pass_all": 38,
+   "cnt_pass_count_only": 227,
+   "cnt_pass_rand_subset": 183,
+   "cnt_pass_screened": 411,
+   "cnt_pass_disp_only": 178,
+   "cnt_pass_n1_psr0": 230,
+   "cnt_pass_all_n1": 0
   },
   "floor0.12": {
    "reps": 4000,
@@ -83,7 +105,18 @@
    "se_pass_screened": 0.020047310603920336,
    "se_pass_all": 0.015526234845465163,
    "pass_n1_psr0": 0.8903225806451613,
-   "winner_below_median_true_sr": 0.0
+   "winner_below_median_true_sr": 0.0,
+   "pass_disp_only": 0.4604904632152589,
+   "pass_all_n1": 0.0064516129032258064,
+   "n0_count": 3323,
+   "n1_count": 310,
+   "cnt_pass_all": 36,
+   "cnt_pass_count_only": 215,
+   "cnt_pass_rand_subset": 200,
+   "cnt_pass_screened": 301,
+   "cnt_pass_disp_only": 169,
+   "cnt_pass_n1_psr0": 276,
+   "cnt_pass_all_n1": 2
   },
   "topk3.00": {
    "reps": 4000,
@@ -101,7 +134,18 @@
    "se_pass_screened": 0.005729741486315068,
    "se_pass_all": 0.0015337657904647632,
    "pass_n1_psr0": null,
-   "winner_below_median_true_sr": 0.0
+   "winner_below_median_true_sr": 0.0,
+   "pass_disp_only": 0.05325,
+   "pass_all_n1": null,
+   "n0_count": 0,
+   "n1_count": 0,
+   "cnt_pass_all": 38,
+   "cnt_pass_count_only": 366,
+   "cnt_pass_rand_subset": 246,
+   "cnt_pass_screened": 622,
+   "cnt_pass_disp_only": 213,
+   "cnt_pass_n1_psr0": 0,
+   "cnt_pass_all_n1": 0
   },
   "topk7.00": {
    "reps": 4000,
@@ -119,7 +163,18 @@
    "se_pass_screened": 0.004524930938699507,
    "se_pass_all": 0.0015337657904647632,
    "pass_n1_psr0": null,
-   "winner_below_median_true_sr": 0.0
+   "winner_below_median_true_sr": 0.0,
+   "pass_disp_only": 0.03175,
+   "pass_all_n1": null,
+   "n0_count": 0,
+   "n1_count": 0,
+   "cnt_pass_all": 38,
+   "cnt_pass_count_only": 162,
+   "cnt_pass_rand_subset": 132,
+   "cnt_pass_screened": 360,
+   "cnt_pass_disp_only": 127,
+   "cnt_pass_n1_psr0": 0,
+   "cnt_pass_all_n1": 0
   }
  },
  "premium": {
@@ -139,7 +194,18 @@
    "se_pass_screened": 0.008324628613739027,
    "se_pass_all": 0.007637711615651001,
    "pass_n1_psr0": 0.4908256880733945,
-   "winner_below_median_true_sr": 0.0
+   "winner_below_median_true_sr": 0.0,
+   "pass_disp_only": 0.4339904420549582,
+   "pass_all_n1": 0.0,
+   "n0_count": 434,
+   "n1_count": 218,
+   "cnt_pass_all": 891,
+   "cnt_pass_count_only": 1415,
+   "cnt_pass_rand_subset": 1310,
+   "cnt_pass_screened": 2123,
+   "cnt_pass_disp_only": 1453,
+   "cnt_pass_n1_psr0": 107,
+   "cnt_pass_all_n1": 0
   },
   "floor0.10": {
    "reps": 4000,
@@ -157,7 +223,18 @@
    "se_pass_screened": 0.007433856984660768,
    "se_pass_all": 0.008244811977789398,
    "pass_n1_psr0": 0.7483443708609272,
-   "winner_below_median_true_sr": 0.0
+   "winner_below_median_true_sr": 0.0,
+   "pass_disp_only": 0.5188834154351396,
+   "pass_all_n1": 0.0,
+   "n0_count": 653,
+   "n1_count": 302,
+   "cnt_pass_all": 891,
+   "cnt_pass_count_only": 1681,
+   "cnt_pass_rand_subset": 1595,
+   "cnt_pass_screened": 2393,
+   "cnt_pass_disp_only": 1580,
+   "cnt_pass_n1_psr0": 226,
+   "cnt_pass_all_n1": 0
   },
   "floor0.12": {
    "reps": 4000,
@@ -175,7 +252,18 @@
    "se_pass_screened": 0.006298353988562777,
    "se_pass_all": 0.00906945756415331,
    "pass_n1_psr0": 0.9102902374670184,
-   "winner_below_median_true_sr": 0.0
+   "winner_below_median_true_sr": 0.0,
+   "pass_disp_only": 0.6295057599405426,
+   "pass_all_n1": 0.002638522427440633,
+   "n0_count": 930,
+   "n1_count": 379,
+   "cnt_pass_all": 890,
+   "cnt_pass_count_only": 1889,
+   "cnt_pass_rand_subset": 1850,
+   "cnt_pass_screened": 2364,
+   "cnt_pass_disp_only": 1694,
+   "cnt_pass_n1_psr0": 345,
+   "cnt_pass_all_n1": 1
   },
   "topk3.00": {
    "reps": 4000,
@@ -193,7 +281,18 @@
    "se_pass_screened": 0.007027784145803,
    "se_pass_all": 0.006578989996572422,
    "pass_n1_psr0": null,
-   "winner_below_median_true_sr": 0.0
+   "winner_below_median_true_sr": 0.0,
+   "pass_disp_only": 0.45775,
+   "pass_all_n1": null,
+   "n0_count": 0,
+   "n1_count": 0,
+   "cnt_pass_all": 891,
+   "cnt_pass_count_only": 2478,
+   "cnt_pass_rand_subset": 2351,
+   "cnt_pass_screened": 2916,
+   "cnt_pass_disp_only": 1831,
+   "cnt_pass_n1_psr0": 0,
+   "cnt_pass_all_n1": 0
   },
   "topk7.00": {
    "reps": 4000,
@@ -211,7 +310,18 @@
    "se_pass_screened": 0.007684298113686115,
    "se_pass_all": 0.006578989996572422,
    "pass_n1_psr0": null,
-   "winner_below_median_true_sr": 0.0
+   "winner_below_median_true_sr": 0.0,
+   "pass_disp_only": 0.41375,
+   "pass_all_n1": null,
+   "n0_count": 0,
+   "n1_count": 0,
+   "cnt_pass_all": 891,
+   "cnt_pass_count_only": 1877,
+   "cnt_pass_rand_subset": 1790,
+   "cnt_pass_screened": 2470,
+   "cnt_pass_disp_only": 1655,
+   "cnt_pass_n1_psr0": 0,
+   "cnt_pass_all_n1": 0
   }
  },
  "skill_lo": {
@@ -231,7 +341,18 @@
    "se_pass_screened": 0.00781386173543604,
    "se_pass_all": 0.007087125403711771,
    "pass_n1_psr0": 0.6020942408376964,
-   "winner_below_median_true_sr": 0.15317594154019112
+   "winner_below_median_true_sr": 0.15317594154019112,
+   "pass_disp_only": 0.44969083754918493,
+   "pass_all_n1": 0.0,
+   "n0_count": 251,
+   "n1_count": 191,
+   "cnt_pass_all": 829,
+   "cnt_pass_count_only": 1449,
+   "cnt_pass_rand_subset": 1273,
+   "cnt_pass_screened": 2423,
+   "cnt_pass_disp_only": 1600,
+   "cnt_pass_n1_psr0": 115,
+   "cnt_pass_all_n1": 0
   },
   "floor0.10": {
    "reps": 4000,
@@ -249,7 +370,18 @@
    "se_pass_screened": 0.007070403225196413,
    "se_pass_all": 0.0075928537625087195,
    "pass_n1_psr0": 0.7622377622377622,
-   "winner_below_median_true_sr": 0.1578144078144078
+   "winner_below_median_true_sr": 0.1578144078144078,
+   "pass_disp_only": 0.5396825396825397,
+   "pass_all_n1": 0.0034965034965034965,
+   "n0_count": 438,
+   "n1_count": 286,
+   "cnt_pass_all": 828,
+   "cnt_pass_count_only": 1756,
+   "cnt_pass_rand_subset": 1629,
+   "cnt_pass_screened": 2600,
+   "cnt_pass_disp_only": 1768,
+   "cnt_pass_n1_psr0": 218,
+   "cnt_pass_all_n1": 1
   },
   "floor0.12": {
    "reps": 4000,
@@ -267,7 +399,18 @@
    "se_pass_screened": 0.005899924163931316,
    "se_pass_all": 0.008252405278313156,
    "pass_n1_psr0": 0.927027027027027,
-   "winner_below_median_true_sr": 0.16175972927241963
+   "winner_below_median_true_sr": 0.16175972927241963,
+   "pass_disp_only": 0.6294416243654822,
+   "pass_all_n1": 0.010810810810810811,
+   "n0_count": 675,
+   "n1_count": 370,
+   "cnt_pass_all": 825,
+   "cnt_pass_count_only": 2005,
+   "cnt_pass_rand_subset": 1908,
+   "cnt_pass_screened": 2611,
+   "cnt_pass_disp_only": 1860,
+   "cnt_pass_n1_psr0": 343,
+   "cnt_pass_all_n1": 4
   },
   "topk3.00": {
    "reps": 4000,
@@ -285,7 +428,18 @@
    "se_pass_screened": 0.006215283581623608,
    "se_pass_all": 0.006408928098754112,
    "pass_n1_psr0": null,
-   "winner_below_median_true_sr": 0.144
+   "winner_below_median_true_sr": 0.144,
+   "pass_disp_only": 0.52425,
+   "pass_all_n1": null,
+   "n0_count": 0,
+   "n1_count": 0,
+   "cnt_pass_all": 829,
+   "cnt_pass_count_only": 2686,
+   "cnt_pass_rand_subset": 2516,
+   "cnt_pass_screened": 3236,
+   "cnt_pass_disp_only": 2097,
+   "cnt_pass_n1_psr0": 0,
+   "cnt_pass_all_n1": 0
   },
   "topk7.00": {
    "reps": 4000,
@@ -303,7 +457,18 @@
    "se_pass_screened": 0.007325571650048889,
    "se_pass_all": 0.006408928098754112,
    "pass_n1_psr0": null,
-   "winner_below_median_true_sr": 0.144
+   "winner_below_median_true_sr": 0.144,
+   "pass_disp_only": 0.4535,
+   "pass_all_n1": null,
+   "n0_count": 0,
+   "n1_count": 0,
+   "cnt_pass_all": 829,
+   "cnt_pass_count_only": 1982,
+   "cnt_pass_rand_subset": 1839,
+   "cnt_pass_screened": 2752,
+   "cnt_pass_disp_only": 1814,
+   "cnt_pass_n1_psr0": 0,
+   "cnt_pass_all_n1": 0
   }
  },
  "skill_mid": {
@@ -323,7 +488,18 @@
    "se_pass_screened": 0.007197697781872128,
    "se_pass_all": 0.0064251248934381645,
    "pass_n1_psr0": 0.6692913385826772,
-   "winner_below_median_true_sr": 0.06979830148619957
+   "winner_below_median_true_sr": 0.06979830148619957,
+   "pass_disp_only": 0.4968152866242038,
+   "pass_all_n1": 0.0,
+   "n0_count": 105,
+   "n1_count": 127,
+   "cnt_pass_all": 726,
+   "cnt_pass_count_only": 1437,
+   "cnt_pass_rand_subset": 1295,
+   "cnt_pass_screened": 2766,
+   "cnt_pass_disp_only": 1872,
+   "cnt_pass_n1_psr0": 85,
+   "cnt_pass_all_n1": 0
   },
   "floor0.10": {
    "reps": 4000,
@@ -341,7 +517,18 @@
    "se_pass_screened": 0.006283938498190467,
    "se_pass_all": 0.006751137358659481,
    "pass_n1_psr0": 0.8571428571428571,
-   "winner_below_median_true_sr": 0.07249227311042428
+   "winner_below_median_true_sr": 0.07249227311042428,
+   "pass_disp_only": 0.5686990727732509,
+   "pass_all_n1": 0.0,
+   "n0_count": 224,
+   "n1_count": 217,
+   "cnt_pass_all": 725,
+   "cnt_pass_count_only": 1779,
+   "cnt_pass_rand_subset": 1639,
+   "cnt_pass_screened": 2957,
+   "cnt_pass_disp_only": 2024,
+   "cnt_pass_n1_psr0": 186,
+   "cnt_pass_all_n1": 0
   },
   "floor0.12": {
    "reps": 4000,
@@ -359,7 +546,18 @@
    "se_pass_screened": 0.005433919638505674,
    "se_pass_all": 0.007249471808668209,
    "pass_n1_psr0": 0.9667673716012085,
-   "winner_below_median_true_sr": 0.07635919364691508
+   "winner_below_median_true_sr": 0.07635919364691508,
+   "pass_disp_only": 0.6359193646915089,
+   "pass_all_n1": 0.006042296072507553,
+   "n0_count": 395,
+   "n1_count": 331,
+   "cnt_pass_all": 723,
+   "cnt_pass_count_only": 2082,
+   "cnt_pass_rand_subset": 1903,
+   "cnt_pass_screened": 2919,
+   "cnt_pass_disp_only": 2082,
+   "cnt_pass_n1_psr0": 320,
+   "cnt_pass_all_n1": 2
   },
   "topk3.00": {
    "reps": 4000,
@@ -377,7 +575,18 @@
    "se_pass_screened": 0.0049766391771957925,
    "se_pass_all": 0.006094213443915465,
    "pass_n1_psr0": null,
-   "winner_below_median_true_sr": 0.06675
+   "winner_below_median_true_sr": 0.06675,
+   "pass_disp_only": 0.5865,
+   "pass_all_n1": null,
+   "n0_count": 0,
+   "n1_count": 0,
+   "cnt_pass_all": 726,
+   "cnt_pass_count_only": 2991,
+   "cnt_pass_rand_subset": 2786,
+   "cnt_pass_screened": 3554,
+   "cnt_pass_disp_only": 2346,
+   "cnt_pass_n1_psr0": 0,
+   "cnt_pass_all_n1": 0
   },
   "topk7.00": {
    "reps": 4000,
@@ -395,7 +604,18 @@
    "se_pass_screened": 0.0065816221404757045,
    "se_pass_all": 0.006094213443915465,
    "pass_n1_psr0": null,
-   "winner_below_median_true_sr": 0.06675
+   "winner_below_median_true_sr": 0.06675,
+   "pass_disp_only": 0.5145,
+   "pass_all_n1": null,
+   "n0_count": 0,
+   "n1_count": 0,
+   "cnt_pass_all": 726,
+   "cnt_pass_count_only": 2108,
+   "cnt_pass_rand_subset": 1912,
+   "cnt_pass_screened": 3108,
+   "cnt_pass_disp_only": 2058,
+   "cnt_pass_n1_psr0": 0,
+   "cnt_pass_all_n1": 0
   }
  },
  "skill_hi": {
@@ -415,7 +635,18 @@
    "se_pass_screened": 0.006685012902709807,
    "se_pass_all": 0.00614031184391447,
    "pass_n1_psr0": 0.8666666666666667,
-   "winner_below_median_true_sr": 0.020076238881829734
+   "winner_below_median_true_sr": 0.020076238881829734,
+   "pass_disp_only": 0.5667090216010165,
+   "pass_all_n1": 0.0,
+   "n0_count": 35,
+   "n1_count": 30,
+   "cnt_pass_all": 713,
+   "cnt_pass_count_only": 1452,
+   "cnt_pass_rand_subset": 1294,
+   "cnt_pass_screened": 3039,
+   "cnt_pass_disp_only": 2230,
+   "cnt_pass_n1_psr0": 26,
+   "cnt_pass_all_n1": 0
   },
   "floor0.10": {
    "reps": 4000,
@@ -433,7 +664,18 @@
    "se_pass_screened": 0.005900615934980099,
    "se_pass_all": 0.0062605275352108575,
    "pass_n1_psr0": 0.9195402298850575,
-   "winner_below_median_true_sr": 0.02051948051948052
+   "winner_below_median_true_sr": 0.02051948051948052,
+   "pass_disp_only": 0.6155844155844156,
+   "pass_all_n1": 0.0,
+   "n0_count": 63,
+   "n1_count": 87,
+   "cnt_pass_all": 713,
+   "cnt_pass_count_only": 1815,
+   "cnt_pass_rand_subset": 1577,
+   "cnt_pass_screened": 3236,
+   "cnt_pass_disp_only": 2370,
+   "cnt_pass_n1_psr0": 80,
+   "cnt_pass_all_n1": 0
   },
   "floor0.12": {
    "reps": 4000,
@@ -451,7 +693,18 @@
    "se_pass_screened": 0.005175619048891896,
    "se_pass_all": 0.006475775239305842,
    "pass_n1_psr0": 0.9612903225806452,
-   "winner_below_median_true_sr": 0.02080518778708457
+   "winner_below_median_true_sr": 0.02080518778708457,
+   "pass_disp_only": 0.6665766009186707,
+   "pass_all_n1": 0.012903225806451613,
+   "n0_count": 144,
+   "n1_count": 155,
+   "cnt_pass_all": 711,
+   "cnt_pass_count_only": 2140,
+   "cnt_pass_rand_subset": 1916,
+   "cnt_pass_screened": 3288,
+   "cnt_pass_disp_only": 2467,
+   "cnt_pass_n1_psr0": 149,
+   "cnt_pass_all_n1": 2
   },
   "topk3.00": {
    "reps": 4000,
@@ -469,7 +722,18 @@
    "se_pass_screened": 0.003813004065038485,
    "se_pass_all": 0.0060513828481595835,
    "pass_n1_psr0": null,
-   "winner_below_median_true_sr": 0.01975
+   "winner_below_median_true_sr": 0.01975,
+   "pass_disp_only": 0.67075,
+   "pass_all_n1": null,
+   "n0_count": 0,
+   "n1_count": 0,
+   "cnt_pass_all": 713,
+   "cnt_pass_count_only": 3255,
+   "cnt_pass_rand_subset": 3065,
+   "cnt_pass_screened": 3752,
+   "cnt_pass_disp_only": 2683,
+   "cnt_pass_n1_psr0": 0,
+   "cnt_pass_all_n1": 0
   },
   "topk7.00": {
    "reps": 4000,
@@ -487,7 +751,18 @@
    "se_pass_screened": 0.005555221361476066,
    "se_pass_all": 0.0060513828481595835,
    "pass_n1_psr0": null,
-   "winner_below_median_true_sr": 0.01975
+   "winner_below_median_true_sr": 0.01975,
+   "pass_disp_only": 0.6075,
+   "pass_all_n1": null,
+   "n0_count": 0,
+   "n1_count": 0,
+   "cnt_pass_all": 713,
+   "cnt_pass_count_only": 2366,
+   "cnt_pass_rand_subset": 2166,
+   "cnt_pass_screened": 3423,
+   "cnt_pass_disp_only": 2430,
+   "cnt_pass_n1_psr0": 0,
+   "cnt_pass_all_n1": 0
   }
  }
 }

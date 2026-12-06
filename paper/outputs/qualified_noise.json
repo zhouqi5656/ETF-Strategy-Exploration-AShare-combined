@@ -1,0 +1,38 @@
+{
+  "seed": 20261601,
+  "draws": 4000,
+  "mean_block": 20,
+  "logs": {
+    "claude": {
+      "qualified_rounds": [
+        56,
+        58,
+        59
+      ],
+      "observed_sd": 0.003737568081374077,
+      "noise_mean": 0.006387507526637771,
+      "observed_to_noise": 0.5851371706079918,
+      "percentile": 35.65
+    },
+    "chatgpt": {
+      "qualified_rounds": [
+        46,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "observed_sd": 0.004449440584298535,
+      "noise_mean": 0.005016958217993155,
+      "observed_to_noise": 0.8868801355252995,
+      "percentile": 44.275
+    },
+    "deepseek": {
+      "qualified_rounds": [
+        45
+      ]
+    }
+  }
+}
