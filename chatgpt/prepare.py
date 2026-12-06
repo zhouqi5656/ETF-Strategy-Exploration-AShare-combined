@@ -66,7 +66,7 @@ OOS_START = "20250101"        # OOS封存起点
 OOS_END = "20260630"          # OOS封存终点（含当日）
 OOS_EXCLUSIVE = pd.Timestamp("2025-01-01")
 
-COMMISSION_RATE = 0.0005      # 万0.5佣金
+COMMISSION_RATE = 0.0005      # 万分之五佣金（0.05%，5 个基点）
 COMMISSION_MIN = 5.0          # 每只ETF每笔交易最低佣金5元
 COMMISSION_MIN_CONSERVATIVE = 5.0
 BACKTEST_NOTIONAL_CAPITAL = 5_000_000.0  # 归一化净值对应的名义本金，用于最低佣金和冲击成本
@@ -151,7 +151,7 @@ def _fetch_etf_data(etf_code: str, start_date: str, end_date: str) -> pd.DataFra
         if _cache_covers_end(df, end_date):
             return df.copy()
 
-    # 从AKShare拉取
+    # 旧版可选下载路径使用后复权（hfq）。正式实验从固定本地缓存读取行情。
     print(f"Fetching {etf_code} from AKShare ({start_date} to {end_date})...")
     try:
         raw = ak.fund_etf_hist_em(symbol=etf_code, period="daily",
@@ -261,7 +261,7 @@ def _fetch_index_data(index_code: str, start_date: str, end_date: str) -> pd.Dat
         raise RuntimeError(f"All data sources failed for {index_code}: {e}")
 
 def load_local_raw_data(end_date: str) -> None:
-    """Load the fixed local parquet cache without network access."""
+    """Read the fixed experiment cache without network access or price adjustment."""
     global _data_cache
     requested_end = pd.Timestamp(end_date)
     series = {

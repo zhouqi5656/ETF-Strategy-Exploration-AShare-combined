@@ -12,6 +12,12 @@ The `claude`, `chatgpt`, and `deepseek` directories correspond to Claude Sonnet 
 
 The paper's numerical scripts and selected result files are in `paper/`. The analysis of the archived development matrices runs locally using these files. Running the original frozen-winner backtest requires the relevant licensed quotation inputs in the corresponding model's `data/raw/` directory.
 
+## Experiment protocol
+
+Each model log contains scored rounds 1–60 and one separate holdout record for its frozen winner (359 trading days, January 2025 through June 2026). Claude, GPT, and DeepSeek had 1, 3, and 5 replaced submissions, respectively, within the 60 numbered rounds. Those unsuccessful or duplicate submissions produced no candidate return series. The 61/63/65 counts in Table 2 are a sensitivity calculation that includes such submissions.
+
+The evaluator charges 0.05% (5 basis points) of the amount traded on each buy or sell, subject to a RMB 5 minimum per ETF trade. It applies ETF-specific slippage separately. The formal development and holdout entry points read a fixed local Parquet cache and use the prices as stored. The optional AKShare downloader in `prepare.py` requests `hfq` (back-adjusted prices). That code path does not identify or change the adjustment basis of the fixed inputs used by the formal experiments.
+
 ## Reproduce the reported analyses
 
 The environment used to check the bundle was Python 3.11.9. Install dependencies with `python -m pip install -r requirements.txt`. Run commands from the repository root unless specified otherwise. Scripts may overwrite their matching result files. Keep the distributed snapshots in a separate checkout for comparison.
